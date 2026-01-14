@@ -4,6 +4,14 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Portfolio Website 2</title>
+
+  <!-- Smart base href: only applied when on GitHub Pages -->
+  <script>
+    if (window.location.hostname.endsWith('github.io')) {
+      document.write('<base href="/Portfolio-website-2/">');
+    }
+  </script>
+
   <link rel="stylesheet" href="styles.css">
   <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
 </head>
@@ -55,7 +63,6 @@
         <p>Graphic Design</p>
       </div>
       <div class="window-content two-column">
-        <!-- Left: File List -->
         <div class="file-list">
           <div class="file-item selected"
                data-src="assets/graphic-design/dance-poster.png"
@@ -129,7 +136,6 @@
             <span>Retro pug.PNG</span>
           </div>
 
-          <!-- Rewardino series (SVGs) -->
           <div class="file-item"
                data-src="assets/graphic-design/rewardino-best.svg"
                data-title="Rewardino Best"
@@ -176,7 +182,6 @@
           </div>
         </div>
 
-        <!-- Right: Preview pane -->
         <div class="preview-pane">
           <div class="preview-thumbnail" id="preview-click-graphic">
             <img src="assets/graphic-design/dance-poster.png" alt="Dance Poster" class="preview-img">
@@ -200,7 +205,6 @@
         <p>Video Editing</p>
       </div>
       <div class="window-content two-column">
-        <!-- Left: File List -->
         <div class="file-list">
           <div class="file-item selected"
                data-src="assets/videos/camping-siblings.mp4"
@@ -322,7 +326,6 @@
           </div>
         </div>
 
-        <!-- Right: Preview pane -->
         <div class="preview-pane">
           <div class="preview-thumbnail" id="preview-click">
             <img src="assets/videos/thumbs/camping-siblings-thumb.jpg" alt="Camping Siblings" class="preview-img">
@@ -340,14 +343,13 @@
       </div>
     </div>
 
-    <!-- Merch Window (updated with two-column layout and hoodies) -->
+    <!-- Merch Window -->
     <div class="mini-window" id="window-merch">
       <div class="window-header">
         <button class="close-btn"></button>
         <p>Merch</p>
       </div>
       <div class="window-content two-column">
-        <!-- Left: File List -->
         <div class="file-list">
           <div class="file-item selected"
                data-src="assets/merch/blue-hoodie.png"
@@ -368,7 +370,6 @@
           </div>
         </div>
 
-        <!-- Right: Preview pane -->
         <div class="preview-pane">
           <div class="preview-thumbnail" id="preview-click-merch">
             <img src="assets/merch/blue-hoodie.png" alt="Blue Hoodie" class="preview-img">
