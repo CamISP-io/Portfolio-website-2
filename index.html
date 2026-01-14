@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio Website 2</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body class="dark-theme">
+  <div class="desktop">
+    <div class="custom-cursor"></div>
+
+    <!-- Logo -->
+    <div class="logo-container">
+      <img src="logo-black.png" alt="Logo" class="logo light-logo">
+      <img src="logo-white.png" alt="Logo" class="logo dark-logo">
+    </div>
+
+    <!-- Folders -->
+    <div class="folder-container">
+      <div class="folder" data-window="graphic-design">
+        <div class="folder-icon-container">
+          <img src="Folder.png" alt="Folder" class="folder-icon">
+        </div>
+        <p>Graphic Design</p>
+      </div>
+
+      <div class="folder" data-window="video-editing">
+        <div class="folder-icon-container">
+          <img src="Folder.png" alt="Folder" class="folder-icon">
+        </div>
+        <p>Video Editing</p>
+      </div>
+
+      <div class="folder" data-window="merch">
+        <div class="folder-icon-container">
+          <img src="Folder.png" alt="Folder" class="folder-icon">
+        </div>
+        <p>Merch</p>
+      </div>
+
+      <div class="folder" data-window="photography">
+        <div class="folder-icon-container">
+          <img src="Folder.png" alt="Folder" class="folder-icon">
+        </div>
+        <p>Photography and Editing</p>
+      </div>
+    </div>
+
+    <!-- Graphic Design Window -->
+    <div class="mini-window" id="window-graphic-design">
+      <div class="window-header">
+        <button class="close-btn"></button>
+        <p>Graphic Design</p>
+      </div>
+      <div class="window-content two-column">
+        <!-- Left: File List -->
+        <div class="file-list">
+          <div class="file-item selected"
+               data-src="assets/graphic-design/dance-poster.png"
+               data-title="Dance Poster"
+               data-description="Vibrant poster design for a dance event with dynamic colors and motion effects."
+               data-thumb="assets/graphic-design/dance-poster.png">
+            <span class="file-icon">🖼️</span>
+            <span>Dance poster.PNG</span>
+          </div>
+
+          <div class="file-item"
+               data-src="assets/graphic-design/echo.png"
+               data-title="Echo"
+               data-description="Abstract graphic exploring echo themes with layered soundwave visuals."
+               data-thumb="assets/graphic-design/echo.png">
+            <span class="file-icon">🖼️</span>
+            <span>Echo.PNG</span>
+          </div>
+
+          <div class="file-item"
+               data-src="assets/graphic-design/neonet.png"
+               data-title="Neonet"
+               data-description="Neon-inspired digital art with glowing effects and futuristic elements."
+               data-thumb="assets/graphic-design/neonet.png">
+            <span class="file-icon">🖼️</span>
+            <span>Neonet.PNG</span>
+          </div>
+
+          <div class="file-item"
+               data-src="assets/graphic-design/ikea-old-times.png"
+               data-title="IKEA Old Times"
+               data-description="Nostalgic design recreating vintage IKEA aesthetics with retro furniture motifs."
+               data-thumb="assets/graphic-design/ikea-old-times.png">
+            <span class="file-icon">🖼️</span>
+            <span>IKEA old times.PNG</span>
+          </div>
+
+          <div class="file-item"
+               data-src="assets/graphic-design/orca.png"
+               data-title="Orca"
+               data-description="Marine-themed graphic featuring an orca whale in a stylized oceanic scene."
+               data-thumb="assets/graphic-design/orca.png">
+            <span class="file-icon">🖼️</span>
+            <span>Orca.PNG</span>
+          </div>
+
+          <div class="file-item"
+               data-src="assets/graphic-design/playa.png"
+               data-title="Playa"
+               data-description="Beach-inspired design with sandy textures and tropical elements."
+               data-thumb="assets/graphic-design/playa.png">
+            <span class="file-icon">🖼️</span>
+            <span>Playa.PNG</span>
+          </div>
+
+          <div class="file-item"
+               data-src="assets/graphic-design/pub-quiz.png"
+               data-title="Pub Quiz"
+               data-description="Fun poster for a pub quiz night with trivia icons and playful typography."
+               data-thumb="assets/graphic-design/pub-quiz.png">
+            <span class="file-icon">🖼️</span>
+            <span>Pub quiz.PNG</span>
+          </div>
+
+          <div class="file-item"
+               data-src="assets/graphic-design/retro-pug.png"
+               data-title="Retro Pug"
+               data-description="Vintage-style illustration of a pug dog with retro color palette and patterns."
+               data-thumb="assets/graphic-design/retro-pug.png">
+            <span class="file-icon">🖼️</span>
+            <span>Retro pug.PNG</span>
+          </div>
+
+          <!-- Rewardino series (SVGs) -->
+          <div class="file-item"
+               data-src="assets/graphic-design/rewardino-best.svg"
+               data-title="Rewardino Best"
+               data-description="Premium version illustration of Rewardino character in its best form."
+               data-thumb="assets/graphic-design/rewardino-best.svg">
+            <span class="file-icon">🖼️</span>
+            <span>rewardino-best.SVG</span>
+          </div>
+
+          <div class="file-item"
+               data-src="assets/graphic-design/rewarding-cash.svg"
+               data-title="Rewarding Cash"
+               data-description="Dynamic design featuring Rewardino with cash elements and reward vibes."
+               data-thumb="assets/graphic-design/rewarding-cash.svg">
+            <span class="file-icon">🖼️</span>
+            <span>rewarding-cash.SVG</span>
+          </div>
+
+          <div class="file-item"
+               data-src="assets/graphic-design/rewardino-coin.svg"
+               data-title="Rewardino Coin"
+               data-description="Crypto-inspired illustration of Rewardino holding or transforming into a coin."
+               data-thumb="assets/graphic-design/rewardino-coin.svg">
+            <span class="file-icon">🖼️</span>
+            <span>rewardino-coin.SVG</span>
+          </div>
+
+          <div class="file-item"
+               data-src="assets/graphic-design/rewarding-sign.svg"
+               data-title="Rewarding Sign"
+               data-description="Bold sign-style graphic with Rewardino giving the rewarding signal."
+               data-thumb="assets/graphic-design/rewarding-sign.svg">
+            <span class="file-icon">🖼️</span>
+            <span>rewarding-sign.SVG</span>
+          </div>
+
+          <div class="file-item"
+               data-src="assets/graphic-design/rewardino-sleeping.svg"
+               data-title="Rewardino Sleeping"
+               data-description="Cute sleeping Rewardino character – resting after collecting all the rewards."
+               data-thumb="assets/graphic-design/rewardino-sleeping.svg">
+            <span class="file-icon">🖼️</span>
+            <span>rewardino-sleeping.SVG</span>
+          </div>
+        </div>
+
+        <!-- Right: Preview pane -->
+        <div class="preview-pane">
+          <div class="preview-thumbnail" id="preview-click-graphic">
+            <img src="assets/graphic-design/dance-poster.png" alt="Dance Poster" class="preview-img">
+          </div>
+
+          <div class="preview-info">
+            <h4 id="preview-title-graphic">Dance Poster</h4>
+            <p id="preview-description-graphic">
+              Vibrant poster design for a dance event with dynamic colors and motion effects.
+            </p>
+            <small>Size: 1.2 MB • Resolution: 1080x1920 • PNG</small>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Video Editing Window -->
+    <div class="mini-window" id="window-video-editing">
+      <div class="window-header">
+        <button class="close-btn"></button>
+        <p>Video Editing</p>
+      </div>
+      <div class="window-content two-column">
+        <!-- Left: File List -->
+        <div class="file-list">
+          <div class="file-item selected"
+               data-src="assets/videos/camping-siblings.mp4"
+               data-title="Camping Siblings"
+               data-description="Siblings camping adventure in the mountains. 4K footage with natural lighting and ambient sound."
+               data-thumb="assets/videos/thumbs/camping-siblings-thumb.jpg"
+               data-vertical="true">
+            <span class="file-icon">🎥</span>
+            <span>camping siblings.MP4</span>
+          </div>
+
+          <div class="file-item"
+               data-src="assets/videos/bge-cevapi.mp4"
+               data-title="BGE Cevapi"
+               data-description="Delicious cevapi preparation on the Big Green Egg grill."
+               data-thumb="assets/videos/thumbs/bge-cevapi-thumb.jpg"
+               data-vertical="true">
+            <span class="file-icon">🎥</span>
+            <span>bge-cevapi.MP4</span>
+          </div>
+
+          <div class="file-item"
+               data-src="assets/videos/bge-pizza.mp4"
+               data-title="BGE Pizza"
+               data-description="Perfect pizza baking session on the Big Green Egg."
+               data-thumb="assets/videos/thumbs/bge-pizza-thumb.jpg"
+               data-vertical="true">
+            <span class="file-icon">🎥</span>
+            <span>bge-pizza.MP4</span>
+          </div>
+
+          <div class="file-item"
+               data-src="assets/videos/cibona-achievements.mp4"
+               data-title="Cibona Achievements"
+               data-description="Highlight reel of Cibona's basketball accomplishments."
+               data-thumb="assets/videos/thumbs/cibona-achievements-thumb.jpg"
+               data-vertical="true">
+            <span class="file-icon">🎥</span>
+            <span>cibona-achievements.MP4</span>
+          </div>
+
+          <div class="file-item"
+               data-src="assets/videos/cibona-clean-up-1.mp4"
+               data-title="Cibona Clean Up 1"
+               data-description="Part 1 of Cibona arena/facility cleanup project."
+               data-thumb="assets/videos/thumbs/cibona-clean-up-1-thumb.jpg"
+               data-vertical="true">
+            <span class="file-icon">🎥</span>
+            <span>cibona-clean-up-1.MP4</span>
+          </div>
+
+          <div class="file-item"
+               data-src="assets/videos/cibona-clean-up-2.mp4"
+               data-title="Cibona Clean Up 2"
+               data-description="Part 2 of Cibona arena/facility cleanup project."
+               data-thumb="assets/videos/thumbs/cibona-clean-up-2-thumb.jpg"
+               data-vertical="true">
+            <span class="file-icon">🎥</span>
+            <span>cibona-clean-up-2.MP4</span>
+          </div>
+
+          <div class="file-item"
+               data-src="assets/videos/cibona-clean-up-3.mp4"
+               data-title="Cibona Clean Up 3"
+               data-description="Part 3 of Cibona arena/facility cleanup project."
+               data-thumb="assets/videos/thumbs/cibona-clean-up-3-thumb.jpg"
+               data-vertical="true">
+            <span class="file-icon">🎥</span>
+            <span>cibona-clean-up-3.MP4</span>
+          </div>
+
+          <div class="file-item"
+               data-src="assets/videos/cibona-clean-up-4.mp4"
+               data-title="Cibona Clean Up 4"
+               data-description="Part 4 of Cibona arena/facility cleanup project."
+               data-thumb="assets/videos/thumbs/cibona-clean-up-4-thumb.jpg"
+               data-vertical="true">
+            <span class="file-icon">🎥</span>
+            <span>cibona-clean-up-4.MP4</span>
+          </div>
+
+          <div class="file-item"
+               data-src="assets/videos/wespa-furniture.mp4"
+               data-title="Wespa Furniture"
+               data-description="Showcase of Wespa furniture craftsmanship and design."
+               data-thumb="assets/videos/thumbs/wespa-furniture-thumb.jpg"
+               data-vertical="true">
+            <span class="file-icon">🎥</span>
+            <span>wespa-furniture.MP4</span>
+          </div>
+
+          <div class="file-item"
+               data-src="assets/videos/wespa-switch-it-up.mp4"
+               data-title="Wespa Switch It Up"
+               data-description="Creative furniture transformation concept by Wespa."
+               data-thumb="assets/videos/thumbs/wespa-switch-it-up-thumb.jpg"
+               data-vertical="true">
+            <span class="file-icon">🎥</span>
+            <span>wespa-switch-it-up.MP4</span>
+          </div>
+
+          <div class="file-item"
+               data-src="assets/videos/echo.mp4"
+               data-title="Echo"
+               data-description="Atmospheric short film or music video titled Echo."
+               data-thumb="assets/videos/thumbs/echo-thumb.jpg"
+               data-vertical="true">
+            <span class="file-icon">🎥</span>
+            <span>echo.MP4</span>
+          </div>
+
+          <div class="file-item"
+               data-src="assets/videos/stuck.mp4"
+               data-title="Stuck"
+               data-description="Storytelling short or experimental video titled Stuck."
+               data-thumb="assets/videos/thumbs/stuck-thumb.jpg">
+            <span class="file-icon">🎥</span>
+            <span>stuck.MP4</span>
+          </div>
+        </div>
+
+        <!-- Right: Preview pane -->
+        <div class="preview-pane">
+          <div class="preview-thumbnail" id="preview-click">
+            <img src="assets/videos/thumbs/camping-siblings-thumb.jpg" alt="Camping Siblings" class="preview-img">
+            <div class="play-overlay">▶</div>
+          </div>
+
+          <div class="preview-info">
+            <h4 id="preview-title">Camping Siblings</h4>
+            <p id="preview-description">
+              Siblings camping adventure in the mountains. 4K footage with natural lighting and ambient sound.
+            </p>
+            <small>Duration: 00:30 • Size: 155 MB • 4K • MPEG-4</small>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Merch Window (updated with two-column layout and hoodies) -->
+    <div class="mini-window" id="window-merch">
+      <div class="window-header">
+        <button class="close-btn"></button>
+        <p>Merch</p>
+      </div>
+      <div class="window-content two-column">
+        <!-- Left: File List -->
+        <div class="file-list">
+          <div class="file-item selected"
+               data-src="assets/merch/blue-hoodie.png"
+               data-title="Blue Hoodie"
+               data-description="Clean and comfortable blue hoodie from the collection."
+               data-thumb="assets/merch/blue-hoodie.png">
+            <span class="file-icon">👕</span>
+            <span>blue-hoodie.PNG</span>
+          </div>
+
+          <div class="file-item"
+               data-src="assets/merch/brown-hoodie.png"
+               data-title="Brown Hoodie"
+               data-description="Warm earthy brown hoodie, perfect for everyday wear."
+               data-thumb="assets/merch/brown-hoodie.png">
+            <span class="file-icon">👕</span>
+            <span>brown-hoodie.PNG</span>
+          </div>
+        </div>
+
+        <!-- Right: Preview pane -->
+        <div class="preview-pane">
+          <div class="preview-thumbnail" id="preview-click-merch">
+            <img src="assets/merch/blue-hoodie.png" alt="Blue Hoodie" class="preview-img">
+          </div>
+
+          <div class="preview-info">
+            <h4 id="preview-title-merch">Blue Hoodie</h4>
+            <p id="preview-description-merch">
+              Clean and comfortable blue hoodie from the collection.
+            </p>
+            <small>Size: 1.2 MB • Resolution: 1080x1920 • PNG</small>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Photography -->
+    <div class="mini-window" id="window-photography">
+      <div class="window-header">
+        <button class="close-btn"></button>
+        <p>Photography and Editing</p>
+      </div>
+      <div class="window-content">
+        <p>Photography content coming soon...</p>
+      </div>
+    </div>
+
+    <!-- Theme Toggle -->
+    <button id="theme-toggle" class="theme-toggle">Switch to Light Mode</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
